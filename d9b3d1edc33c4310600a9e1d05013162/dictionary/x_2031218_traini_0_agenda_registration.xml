@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="6da03661c3388310600a9e1d05013112" label="m2m_Agendas_Registrations" max_length="40" name="x_2031218_traini_0_agenda_registration" type="collection">
+        <element attributes="encode_utf8=false" label="Registrations" max_length="32" name="x_2031218_traini_0_registration" reference="x_2031218_traini_0_registration" type="reference"/>
+        <element attributes="encode_utf8=false" label="Agendas" max_length="32" name="x_2031218_traini_0_agenda" reference="x_2031218_traini_0_agenda" type="reference"/>
+        <index name="index">
+            <element name="x_2031218_traini_0_agenda"/>
+        </index>
+    </element>
+</database>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_user_criteria_mtom">
+    <sc_cat_item_user_criteria_mtom action="DELETE">
+        <sc_cat_item display_value="Registration">93d35db1c3f8c310600a9e1d0501313c</sc_cat_item>
+        <sys_class_name>sc_cat_item_user_criteria_mtom</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-12 16:43:26</sys_created_on>
+        <sys_id>4cbc4631c3b00710600a9e1d0501317b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Registration.Reimbursement applicants</sys_name>
+        <sys_package display_value="Training Hub" source="x_2031218_traini_0">d9b3d1edc33c4310600a9e1d05013162</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Training Hub">d9b3d1edc33c4310600a9e1d05013162</sys_scope>
+        <sys_update_name>sc_cat_item_user_criteria_mtom_4cbc4631c3b00710600a9e1d0501317b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-12 16:43:26</sys_updated_on>
+        <user_criteria display_value="Reimbursement applicants">f38445cec364c310600a9e1d05013170</user_criteria>
+    </sc_cat_item_user_criteria_mtom>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Training Hub">d9b3d1edc33c4310600a9e1d05013162</application>
+        <file_path/>
+        <instance_id>20f7abe6db0abd10ebdd2a5913961935</instance_id>
+        <instance_name>dev194071</instance_name>
+        <name>sc_cat_item_user_criteria_mtom_4cbc4631c3b00710600a9e1d0501317b</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_user_criteria_mtom"><sc_cat_item_user_criteria_mtom action="INSERT_OR_UPDATE"><sc_cat_item display_value="Registration">93d35db1c3f8c310600a9e1d0501313c</sc_cat_item><sys_class_name>sc_cat_item_user_criteria_mtom</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-05-12 16:43:26</sys_created_on><sys_id>4cbc4631c3b00710600a9e1d0501317b</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Registration.Reimbursement applicants</sys_name><sys_package display_value="Training Hub" source="x_2031218_traini_0">d9b3d1edc33c4310600a9e1d05013162</sys_package><sys_policy/><sys_scope display_value="Training Hub">d9b3d1edc33c4310600a9e1d05013162</sys_scope><sys_update_name>sc_cat_item_user_criteria_mtom_4cbc4631c3b00710600a9e1d0501317b</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-05-12 16:43:26</sys_updated_on><user_criteria display_value="Reimbursement applicants">f38445cec364c310600a9e1d05013170</user_criteria></sc_cat_item_user_criteria_mtom></record_update>]]></payload>
+        <payload_hash>-1464366512</payload_hash>
+        <record_name>Registration.Reimbursement applicants</record_name>
+        <reverted_from/>
+        <source>aa59c3edc3b88310600a9e1d05013154</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-12 16:43:26</sys_created_on>
+        <sys_id>dcbcca71c3b00710600a9e1d05013114</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e1d126b930000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-12 16:43:26</sys_updated_on>
+        <type>Catalog Item Available for</type>
+        <update_guid>d8bcca716ab0071019c5cb9e03e2d113</update_guid>
+        <update_guid_history>d8bcca716ab0071019c5cb9e03e2d113:-1464366512</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Registration.Reimbursement applicants">4efc86b1c3b00710600a9e1d05013128</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-12 16:44:40</sys_created_on>
+        <sys_db_object display_value="" name="sc_cat_item_user_criteria_mtom">sc_cat_item_user_criteria_mtom</sys_db_object>
+        <sys_id>45ccb3daf08e49e8a0bfa02aa1be2679</sys_id>
+        <sys_metadata>4cbc4631c3b00710600a9e1d0501317b</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Registration.Reimbursement applicants</sys_name>
+        <sys_package display_value="Training Hub" source="x_2031218_traini_0">d9b3d1edc33c4310600a9e1d05013162</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Training Hub">d9b3d1edc33c4310600a9e1d05013162</sys_scope>
+        <sys_scope_delete display_value="">3295a5afbd0d470ca78cf99f4bf08b90</sys_scope_delete>
+        <sys_update_name>sc_cat_item_user_criteria_mtom_4cbc4631c3b00710600a9e1d0501317b</sys_update_name>
+        <sys_update_version display_value="sc_cat_item_user_criteria_mtom_4cbc4631c3b00710600a9e1d0501317b">dcbcca71c3b00710600a9e1d05013114</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-12 16:44:40</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

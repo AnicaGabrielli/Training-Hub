@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sysevent_email_action">
+    <sysevent_email_action action="INSERT_OR_UPDATE">
+        <action_insert>false</action_insert>
+        <action_update>false</action_update>
+        <active>true</active>
+        <advanced_condition/>
+        <affected_field_on_event/>
+        <category display_value="Uncategorized" name="Uncategorized">c97d83137f4432005f58108c3ffa917a</category>
+        <collection>x_2031218_traini_0_registration</collection>
+        <condition/>
+        <content_type>text/html</content_type>
+        <default_interval/>
+        <description/>
+        <digest_from/>
+        <digest_html/>
+        <digest_reply_to/>
+        <digest_separator_html><![CDATA[<p>&nbsp;</p>
+<hr>
+<p>&nbsp;</p>]]></digest_separator_html>
+        <digest_separator_text><![CDATA[\n--------------------------------------------------------------------------------\n]]></digest_separator_text>
+        <digest_subject/>
+        <digest_template/>
+        <digest_text/>
+        <digestable>false</digestable>
+        <enable_dynamic_translation>false</enable_dynamic_translation>
+        <event_name>activate.life.cycle.migration</event_name>
+        <event_parm_1>false</event_parm_1>
+        <event_parm_2>false</event_parm_2>
+        <exclude_delegates>false</exclude_delegates>
+        <force_delivery>false</force_delivery>
+        <from/>
+        <generation_type>triggered</generation_type>
+        <importance/>
+        <include_attachments>false</include_attachments>
+        <item>event.parm1</item>
+        <item_table/>
+        <mandatory>false</mandatory>
+        <message/>
+        <message_html><![CDATA[<table width="100%" cellspacing="0" cellpadding="0" bgcolor="#0f0f0f">
+<tbody>
+<tr>
+<td style="padding: 40px 20px;" align="center">
+<table style="border-radius: 16px; overflow: hidden; background: #ffffff; font-family: Arial, sans-serif;" width="600" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td style="background: #000000; padding: 20px 40px 30px;" align="center">
+<div style="margin-bottom: 14px;"><span style="display: inline-block; background: #ef4444; color: #000000; font-size: 20px; letter-spacing: 4px; padding: 6px 22px; border-radius: 30px;"> TRAINING HUB </span></div>
+<h1 style="font-size: 32px; color: #ef4444; letter-spacing: 2px; margin: 0;">Registration Rejected</h1>
+</td>
+</tr>
+<tr>
+<td style="background: #f9fafb; padding: 36px 48px 20px; border-top: 4px solid #ef4444;">
+<p style="font-size: 15px; color: #333; line-height: 1.7; margin-bottom: 18px;">Hi <strong>${opened_by.first_name}</strong>,</p>
+<p style="font-size: 15px; color: #444; line-height: 1.7; margin-bottom: 26px;">Thank you for your interest in the training <strong>${agenda.course.name}</strong>. After review, your registration request was <strong style="color: #b91c1c;">not approved</strong>.</p>
+<table style="margin-bottom: 28px;" width="100%" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td style="background: #000000; border-radius: 12px; padding: 22px 26px;">
+<table style="height: 46px; width: 81.528%;" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td style="width: 16.2176%; height: 38px; background: rgb(239, 68, 68); border-radius: 50%; text-align: center; line-height: 38px; font-size: 18px; color: rgb(0, 0, 0);">❌</td>
+<td style="padding-left: 14px; width: 83.8368%;">
+<p style="font-size: 11px; letter-spacing: 3px; color: #ef4444; margin: 0 0 4px 0;">REGISTRATION STATUS</p>
+<p style="font-size: 22px; font-weight: bold; color: #ffffff; margin: 0;">Rejected</p>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<table style="margin-bottom: 28px;" width="100%" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td style="border: 1.5px solid #e5e7eb; border-radius: 10px; padding: 20px 24px;">
+<p style="font-size: 11px; letter-spacing: 3px; color: #6b7280; margin-bottom: 16px;">REGISTRATION DETAILS</p>
+<p style="font-size: 14px; color: #111; font-weight: 600; line-height: 1.7;">Registration Number: ${number}<br>Course: ${agenda.course.name}<br>Agenda: ${agenda.name}<br>Training Date: ${agenda.date}</p>
+<p style="font-size: 14px; color: #111; font-weight: 600; line-height: 1.7;">Rejection Reason: ${reproval_reason}</p>
+</td>
+</tr>
+</tbody>
+</table>
+<table width="100%" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td style="background: #fef2f2; border-left: 4px solid #ef4444; border-radius: 0 8px 8px 0; padding: 18px 20px;">
+<p style="font-size: 13px; color: #7f1d1d; line-height: 1.8; margin: 0;"><strong>What does this mean?</strong><br>You are not registered for this training at this time. If you have questions or would like to register for another session, please contact your manager or the training administrator.</p>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td style="background: #000000; padding: 28px 40px;" align="center">
+<p style="font-size: 22px; letter-spacing: 4px; color: #ef4444; margin-bottom: 10px;">TRAINING HUB</p>
+<p style="font-size: 12px; color: #6b7280; line-height: 1.8;">&nbsp;</p>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>]]></message_html>
+        <message_list/>
+        <message_text/>
+        <name>Registration reproved</name>
+        <omit_watermark>false</omit_watermark>
+        <order>100</order>
+        <push_message_only>false</push_message_only>
+        <recipient_fields>opened_by</recipient_fields>
+        <recipient_groups/>
+        <recipient_users/>
+        <reply_to/>
+        <send_self>true</send_self>
+        <sms_alternate/>
+        <style/>
+        <subject>Your training registration was not approved ❌</subject>
+        <subscribable>false</subscribable>
+        <sys_class_name>sysevent_email_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-12 18:36:59</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>15f5ae71c3740710600a9e1d050131bb</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Registration reproved</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Training Hub" source="x_2031218_traini_0">d9b3d1edc33c4310600a9e1d05013162</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Training Hub">d9b3d1edc33c4310600a9e1d05013162</sys_scope>
+        <sys_update_name>sysevent_email_action_15f5ae71c3740710600a9e1d050131bb</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-12 19:30:35</sys_updated_on>
+        <sys_version>2</sys_version>
+        <template display_value="Unsubscribe and Preferences">7ed0481f3b0b2200c869c2c703efc487</template>
+        <type>email</type>
+        <weight>0</weight>
+    </sysevent_email_action>
+</record_update>

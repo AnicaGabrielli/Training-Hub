@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
     <element db_object_id="bc25d9a1c37c4310600a9e1d0501312c" label="Agenda" max_length="40" name="x_2031218_traini_0_agenda" type="collection">
         <element label="Date" max_length="40" name="date" type="glide_date"/>
-        <element label="Instructor" max_length="32" name="instructor" reference="sys_user_grmember" reference_qual="group=a18c456dc3f84310600a9e1d05013189^EQ" reference_qual_condition="group=a18c456dc3f84310600a9e1d05013189^EQ" type="reference"/>
-        <element label="Spots Filled" max_length="40" name="spots_filled" type="integer"/>
+        <element label="Instructor" max_length="32" name="instructor" reference="sys_user" reference_qual="javascript:new AgendaUtils().getInstructors();" type="reference" use_reference_qualifier="advanced"/>
+        <element default="0" label="Spots Filled" max_length="40" name="spots_filled" type="integer"/>
         <element label="Name" max_length="40" name="name" type="string"/>
         <element label="Course" max_length="32" name="course" reference="x_2031218_traini_0_course" type="reference"/>
-        <element label="Spots" max_length="40" name="spots" type="integer"/>
+        <element default="0" label="Spots" max_length="40" name="spots" type="integer"/>
         <index name="index">
             <element name="course"/>
         </index>

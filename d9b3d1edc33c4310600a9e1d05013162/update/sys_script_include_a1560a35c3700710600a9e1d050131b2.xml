@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <active>true</active>
+        <api_name>x_2031218_traini_0.AgendaUtils</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description>Script responsible for delivering the names of instructors correctly and filtering those available.</description>
+        <mobile_callable>false</mobile_callable>
+        <name>AgendaUtils</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var AgendaUtils = Class.create();
+AgendaUtils.prototype = {
+    initialize: function() {},
+
+    getInstructors: function() {
+        var groupName = 'Training instructors';
+        var userIds = [];
+
+        var grp = new GlideRecord('sys_user_group');
+        grp.addQuery('name', groupName);
+        grp.query();
+
+        if (grp.next()) {
+            var member = new GlideRecord('sys_user_grmember');
+            member.addQuery('group', grp.getUniqueValue());
+            member.query();
+            while (member.next()) {
+                userIds.push(member.getValue('user'));
+            }
+        }
+
+        if (userIds.length > 0) {
+            return 'sys_idIN' + userIds.join(',');
+        }
+        return 'sys_id=NULL';
+    },
+
+    type: 'AgendaUtils'
+};]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-12 16:18:56</sys_created_on>
+        <sys_id>a1560a35c3700710600a9e1d050131b2</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>AgendaUtils</sys_name>
+        <sys_package display_value="Training Hub" source="x_2031218_traini_0">d9b3d1edc33c4310600a9e1d05013162</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Training Hub">d9b3d1edc33c4310600a9e1d05013162</sys_scope>
+        <sys_update_name>sys_script_include_a1560a35c3700710600a9e1d050131b2</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-12 16:27:11</sys_updated_on>
+    </sys_script_include>
+</record_update>

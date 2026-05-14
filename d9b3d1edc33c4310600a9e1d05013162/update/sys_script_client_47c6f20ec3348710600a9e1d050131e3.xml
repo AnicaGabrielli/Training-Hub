@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field>course</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Validate Agenda Duplicates</name>
+        <order/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+    if (isLoading || newValue === '') {
+        return;
+    }
+
+    var gaTrainingUtils = new GlideAjax('x_2031218_traini_0.TrainingUtils');
+    gaTrainingUtils.addParam('course', 'sysparm_course');
+    gaTrainingUtils.addParam('date', g_form.getValue('course'));
+    gaTrainingUtils.addParam('sysparm_course_date', g_form.getValue('date'));
+    gaTrainingUtils.getXML(evalAnswer);
+
+    function evalAnswer(response) {
+        var answer = response.responseXML.documentElement.getAttribute("answer").toString();
+        if (answer == 'false') {
+            g_form.addErrorMessage('This course is already scheduled for ' + g_form.getValue('date'));
+            g_form.clearValue('date');
+        } else {
+            g_form.clearMessages();
+        }
+    }
+
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-13 14:27:20</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>47c6f20ec3348710600a9e1d050131e3</sys_id>
+        <sys_mod_count>11</sys_mod_count>
+        <sys_name>Validate Agenda Duplicates</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Training Hub" source="x_2031218_traini_0">d9b3d1edc33c4310600a9e1d05013162</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Training Hub">d9b3d1edc33c4310600a9e1d05013162</sys_scope>
+        <sys_update_name>sys_script_client_47c6f20ec3348710600a9e1d050131e3</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 18:56:07</sys_updated_on>
+        <table>x_2031218_traini_0_agenda</table>
+        <type>onChange</type>
+        <ui_type>10</ui_type>
+        <view/>
+    </sys_script_client>
+</record_update>

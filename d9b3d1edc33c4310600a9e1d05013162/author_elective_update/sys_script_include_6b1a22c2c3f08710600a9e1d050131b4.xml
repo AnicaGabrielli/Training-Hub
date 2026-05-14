@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="DELETE">
+        <access>public</access>
+        <active>true</active>
+        <api_name>x_2031218_traini_0.AgendaValidator</api_name>
+        <caller_access/>
+        <client_callable>true</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>AgendaValidator</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var AgendaValidator = Class.create();
+AgendaValidator.prototype = Object.extendsObject(AbstractAjaxProcessor, {
+
+    validarDuplicidade: function() {
+
+        var course = this.getParameter('sysparm_course');
+        var date = this.getParameter('sysparm_date');
+        var instructor = this.getParameter('sysparm_instructor');
+        var sysId = this.getParameter('sysparm_sys_id');
+
+        if (!course || !date || !instructor) {
+            this.setAnswer('false'); // ✅ correto
+            return;
+        }
+
+        var gr = new GlideRecord('x_2031218_traini_0_agenda');
+        gr.addQuery('date', date);
+
+        var qc = gr.addQuery('course', course);
+        qc.addOrCondition('instructor', instructor);
+
+        if (sysId) {
+            gr.addQuery('sys_id', '!=', sysId);
+        }
+
+        gr.query();
+
+        if (gr.hasNext()) {
+            this.setAnswer('true'); // ✅ em vez de return 'true'
+            return;
+        }
+
+        this.setAnswer('false'); // ✅ em vez de return 'false'
+    }
+
+});]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-13 13:31:42</sys_created_on>
+        <sys_id>6b1a22c2c3f08710600a9e1d050131b4</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_name>AgendaValidator</sys_name>
+        <sys_package display_value="Training Hub" source="x_2031218_traini_0">d9b3d1edc33c4310600a9e1d05013162</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Training Hub">d9b3d1edc33c4310600a9e1d05013162</sys_scope>
+        <sys_update_name>sys_script_include_6b1a22c2c3f08710600a9e1d050131b4</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 14:49:54</sys_updated_on>
+    </sys_script_include>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Training Hub">d9b3d1edc33c4310600a9e1d05013162</application>
+        <file_path/>
+        <instance_id>20f7abe6db0abd10ebdd2a5913961935</instance_id>
+        <instance_name>dev194071</instance_name>
+        <name>sys_script_include_6b1a22c2c3f08710600a9e1d050131b4</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_script_include"&gt;&lt;sys_script_include action="INSERT_OR_UPDATE"&gt;&lt;access&gt;public&lt;/access&gt;&lt;active&gt;true&lt;/active&gt;&lt;api_name&gt;x_2031218_traini_0.AgendaValidator&lt;/api_name&gt;&lt;caller_access/&gt;&lt;client_callable&gt;true&lt;/client_callable&gt;&lt;description/&gt;&lt;mobile_callable&gt;false&lt;/mobile_callable&gt;&lt;name&gt;AgendaValidator&lt;/name&gt;&lt;sandbox_callable&gt;false&lt;/sandbox_callable&gt;&lt;script&gt;&lt;![CDATA[var AgendaValidator = Class.create();
+AgendaValidator.prototype = Object.extendsObject(AbstractAjaxProcessor, {
+
+    validarDuplicidade: function() {
+
+        var course = this.getParameter('sysparm_course');
+        var date = this.getParameter('sysparm_date');
+        var instructor = this.getParameter('sysparm_instructor');
+        var sysId = this.getParameter('sysparm_sys_id');
+
+        if (!course || !date || !instructor) {
+            this.setAnswer('false'); // ✅ correto
+            return;
+        }
+
+        var gr = new GlideRecord('x_2031218_traini_0_agenda');
+        gr.addQuery('date', date);
+
+        var qc = gr.addQuery('course', course);
+        qc.addOrCondition('instructor', instructor);
+
+        if (sysId) {
+            gr.addQuery('sys_id', '!=', sysId);
+        }
+
+        gr.query();
+
+        if (gr.hasNext()) {
+            this.setAnswer('true'); // ✅ em vez de return 'true'
+            return;
+        }
+
+        this.setAnswer('false'); // ✅ em vez de return 'false'
+    }
+
+});]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_include&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-13 13:31:42&lt;/sys_created_on&gt;&lt;sys_id&gt;6b1a22c2c3f08710600a9e1d050131b4&lt;/sys_id&gt;&lt;sys_mod_count&gt;6&lt;/sys_mod_count&gt;&lt;sys_name&gt;AgendaValidator&lt;/sys_name&gt;&lt;sys_package display_value="Training Hub" source="x_2031218_traini_0"&gt;d9b3d1edc33c4310600a9e1d05013162&lt;/sys_package&gt;&lt;sys_policy&gt;read&lt;/sys_policy&gt;&lt;sys_scope display_value="Training Hub"&gt;d9b3d1edc33c4310600a9e1d05013162&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_include_6b1a22c2c3f08710600a9e1d050131b4&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-13 14:49:54&lt;/sys_updated_on&gt;&lt;/sys_script_include&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-1571894851</payload_hash>
+        <record_name>AgendaValidator</record_name>
+        <reverted_from/>
+        <source>aa59c3edc3b88310600a9e1d05013154</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-13 14:49:54</sys_created_on>
+        <sys_id>fe4cbe8ec3748710600a9e1d050131d7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e21d0d5c00000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 14:49:54</sys_updated_on>
+        <type>Script Include</type>
+        <update_guid>7e4cbe8e587487106cc0f1216d8c0bd6</update_guid>
+        <update_guid_history>7e4cbe8e587487106cc0f1216d8c0bd6:-1571894851,326af20e707487108d50b5ccf3385bfb:-141386835,8359b60a2d74871057ce10ecd9e9bd21:-489288715,0ce73ec6817487107b309e1c4c439cdb:-601980884,5380f68a35348710b810ce91b2f52d11:-150253283,706da6066b3487108e4752c751853c89:-2066576137,196a6e8e17f08710f88d7094ec5642f9:1780878380</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-13 14:53:53</sys_created_on>
+        <sys_db_object display_value="" name="sys_script_include">sys_script_include</sys_db_object>
+        <sys_id>0ab0e8d20397425ebc2d08bf3e2754d9</sys_id>
+        <sys_metadata>6b1a22c2c3f08710600a9e1d050131b4</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>AgendaValidator</sys_name>
+        <sys_package display_value="Training Hub" source="x_2031218_traini_0">d9b3d1edc33c4310600a9e1d05013162</sys_package>
+        <sys_parent/>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Training Hub">d9b3d1edc33c4310600a9e1d05013162</sys_scope>
+        <sys_scope_delete display_value="">3295a5afbd0d470ca78cf99f4bf08b90</sys_scope_delete>
+        <sys_update_name>sys_script_include_6b1a22c2c3f08710600a9e1d050131b4</sys_update_name>
+        <sys_update_version display_value="sys_script_include_6b1a22c2c3f08710600a9e1d050131b4">fe4cbe8ec3748710600a9e1d050131d7</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 14:53:53</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

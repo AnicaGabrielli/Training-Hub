@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field/>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>validate 2</name>
+        <order/>
+        <script><![CDATA[function onSubmit() {
+
+    var course = g_form.getValue('course');
+    var date   = g_form.getValue('date');
+    var sysId  = g_form.getUniqueValue();
+
+    if (!course || !date) {
+        return true;
+    }
+
+    // Monta a query
+    var query = 'course=' + course + '^date=' + date;
+    if (sysId) {
+        query += '^sys_id!=' + sysId;
+    }
+
+    var url = '/api/now/table/x_2031218_traini_0_agenda'
+            + '?sysparm_query=' + encodeURIComponent(query)
+            + '&sysparm_limit=1'
+            + '&sysparm_fields=sys_id';
+
+    // Chamada síncrona
+    var xhr = new XMLHttpRequest();
+    xhr.open('GET', url, false);
+    xhr.setRequestHeader('Accept', 'application/json');
+    xhr.send();
+
+    if (xhr.status === 200) {
+        var resultado = JSON.parse(xhr.responseText);
+        if (resultado.result && resultado.result.length > 0) {
+            g_form.addErrorMessage('Já existe uma agenda com este curso nesta mesma data.');
+            return false;
+        }
+    }
+
+    return true;
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-13 16:54:43</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>fe985f86c3788710600a9e1d05013117</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>validate 2</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Training Hub" source="x_2031218_traini_0">d9b3d1edc33c4310600a9e1d05013162</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Training Hub">d9b3d1edc33c4310600a9e1d05013162</sys_scope>
+        <sys_update_name>sys_script_client_fe985f86c3788710600a9e1d05013117</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 18:30:04</sys_updated_on>
+        <table>x_2031218_traini_0_agenda</table>
+        <type>onSubmit</type>
+        <ui_type>10</ui_type>
+        <view/>
+    </sys_script_client>
+</record_update>

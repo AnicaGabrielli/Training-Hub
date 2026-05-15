@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="DELETE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_2031218_traini_0.SpotsAgendaUtils</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>SpotsAgendaUtils</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var SpotsAgendaUtils = Class.create();
+SpotsAgendaUtils.prototype = {
+        initialize: function() {},
+            getAgendasDisponiveis: function() {
+                var ga = new GlideRecord('x_2031218_traini_0_agenda');
+                ga.query();
+
+                var sysIds = [];
+
+                while (ga.next()) {
+                    var preenchidas = parseInt(ga.getValue('spots_filled') || 0);
+                    var totais = parseInt(ga.getValue('spots') || 0);
+
+                    if (preenchidas < totais) {
+                        sysIds.push(ga.getUniqueValue());
+                    }
+                }
+
+                if (sysIds.length === 0) return 'sys_id=NULL';
+
+                return 'sys_idIN' + sysIds.join(',');
+            },
+
+            type: 'SpotsAgendaUtils'
+        };]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 20:06:53</sys_created_on>
+        <sys_id>508dc1eec3744b10600a9e1d05013168</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>SpotsAgendaUtils</sys_name>
+        <sys_package display_value="Training Hub" source="x_2031218_traini_0">d9b3d1edc33c4310600a9e1d05013162</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Training Hub">d9b3d1edc33c4310600a9e1d05013162</sys_scope>
+        <sys_update_name>sys_script_include_508dc1eec3744b10600a9e1d05013168</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 20:06:53</sys_updated_on>
+    </sys_script_include>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Training Hub">d9b3d1edc33c4310600a9e1d05013162</application>
+        <file_path/>
+        <instance_id>20f7abe6db0abd10ebdd2a5913961935</instance_id>
+        <instance_name>dev194071</instance_name>
+        <name>sys_script_include_508dc1eec3744b10600a9e1d05013168</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_script_include"&gt;&lt;sys_script_include action="INSERT_OR_UPDATE"&gt;&lt;access&gt;package_private&lt;/access&gt;&lt;active&gt;true&lt;/active&gt;&lt;api_name&gt;x_2031218_traini_0.SpotsAgendaUtils&lt;/api_name&gt;&lt;caller_access/&gt;&lt;client_callable&gt;false&lt;/client_callable&gt;&lt;description/&gt;&lt;mobile_callable&gt;false&lt;/mobile_callable&gt;&lt;name&gt;SpotsAgendaUtils&lt;/name&gt;&lt;sandbox_callable&gt;false&lt;/sandbox_callable&gt;&lt;script&gt;&lt;![CDATA[var SpotsAgendaUtils = Class.create();
+SpotsAgendaUtils.prototype = {
+        initialize: function() {},
+            getAgendasDisponiveis: function() {
+                var ga = new GlideRecord('x_2031218_traini_0_agenda');
+                ga.query();
+
+                var sysIds = [];
+
+                while (ga.next()) {
+                    var preenchidas = parseInt(ga.getValue('spots_filled') || 0);
+                    var totais = parseInt(ga.getValue('spots') || 0);
+
+                    if (preenchidas &lt; totais) {
+                        sysIds.push(ga.getUniqueValue());
+                    }
+                }
+
+                if (sysIds.length === 0) return 'sys_id=NULL';
+
+                return 'sys_idIN' + sysIds.join(',');
+            },
+
+            type: 'SpotsAgendaUtils'
+        };]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_include&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-14 20:06:53&lt;/sys_created_on&gt;&lt;sys_id&gt;508dc1eec3744b10600a9e1d05013168&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;SpotsAgendaUtils&lt;/sys_name&gt;&lt;sys_package display_value="Training Hub" source="x_2031218_traini_0"&gt;d9b3d1edc33c4310600a9e1d05013162&lt;/sys_package&gt;&lt;sys_policy&gt;read&lt;/sys_policy&gt;&lt;sys_scope display_value="Training Hub"&gt;d9b3d1edc33c4310600a9e1d05013162&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_include_508dc1eec3744b10600a9e1d05013168&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-14 20:06:53&lt;/sys_updated_on&gt;&lt;/sys_script_include&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>1247820107</payload_hash>
+        <record_name>SpotsAgendaUtils</record_name>
+        <reverted_from/>
+        <source>aa59c3edc3b88310600a9e1d05013154</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 20:06:53</sys_created_on>
+        <sys_id>7f6ec1aec3744b10600a9e1d050131aa</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e281964430000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 20:06:53</sys_updated_on>
+        <type>Script Include</type>
+        <update_guid>7b6ec1ae40744b103ee4de51f105afa9</update_guid>
+        <update_guid_history>7b6ec1ae40744b103ee4de51f105afa9:1247820107</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 20:14:50</sys_created_on>
+        <sys_db_object display_value="" name="sys_script_include">sys_script_include</sys_db_object>
+        <sys_id>428fcf2ed7234a009c7b35cc4638bd61</sys_id>
+        <sys_metadata>508dc1eec3744b10600a9e1d05013168</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>SpotsAgendaUtils</sys_name>
+        <sys_package display_value="Training Hub" source="x_2031218_traini_0">d9b3d1edc33c4310600a9e1d05013162</sys_package>
+        <sys_parent/>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Training Hub">d9b3d1edc33c4310600a9e1d05013162</sys_scope>
+        <sys_scope_delete display_value="">3295a5afbd0d470ca78cf99f4bf08b90</sys_scope_delete>
+        <sys_update_name>sys_script_include_508dc1eec3744b10600a9e1d05013168</sys_update_name>
+        <sys_update_version display_value="sys_script_include_508dc1eec3744b10600a9e1d05013168">7f6ec1aec3744b10600a9e1d050131aa</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 20:14:50</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

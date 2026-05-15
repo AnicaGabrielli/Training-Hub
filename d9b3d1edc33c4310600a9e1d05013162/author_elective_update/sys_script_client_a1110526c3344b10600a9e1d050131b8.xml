@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="DELETE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field>course</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Validate Agenda Duplicates Date</name>
+        <order/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+    if (isLoading || newValue === '' || g_form.getValue('course') == '') {
+        return;
+    }
+
+    var gaTrainingUtils = new GlideAjax('x_2031218_traini_0.TrainingUtils');
+    gaTrainingUtils.addParam('sysparm_name', 'courseDateValid');
+    gaTrainingUtils.addParam('sysparm_course_sys_id', g_form.getValue('course'));
+    gaTrainingUtils.addParam('sysparm_course_date', g_form.getValue('date'));
+    gaTrainingUtils.getXML(evalAnswer);
+
+    function evalAnswer(response) {
+        var answer = response.responseXML.documentElement.getAttribute("answer").toString();
+        if (answer == 'false') {
+            g_form.addErrorMessage('This course is already scheduled for ' + oldValue);
+            g_form.clearValue('date');
+        } else {
+            g_form.clearMessages();
+        }
+    }
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 19:08:34</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>a1110526c3344b10600a9e1d050131b8</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Validate Agenda Duplicates Date</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Training Hub" source="x_2031218_traini_0">d9b3d1edc33c4310600a9e1d05013162</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Training Hub">d9b3d1edc33c4310600a9e1d05013162</sys_scope>
+        <sys_update_name>sys_script_client_a1110526c3344b10600a9e1d050131b8</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 19:10:53</sys_updated_on>
+        <table>x_2031218_traini_0_agenda</table>
+        <type>onChange</type>
+        <ui_type>0</ui_type>
+        <view/>
+    </sys_script_client>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Training Hub">d9b3d1edc33c4310600a9e1d05013162</application>
+        <file_path/>
+        <instance_id>20f7abe6db0abd10ebdd2a5913961935</instance_id>
+        <instance_name>dev194071</instance_name>
+        <name>sys_script_client_a1110526c3344b10600a9e1d050131b8</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;&lt;sys_script_client action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;condition/&gt;&lt;description/&gt;&lt;field&gt;course&lt;/field&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name&gt;Validate Agenda Duplicates Date&lt;/name&gt;&lt;order/&gt;&lt;script&gt;&lt;![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+    if (isLoading || newValue === '' || g_form.getValue('course') == '') {
+        return;
+    }
+
+    var gaTrainingUtils = new GlideAjax('x_2031218_traini_0.TrainingUtils');
+    gaTrainingUtils.addParam('sysparm_name', 'courseDateValid');
+    gaTrainingUtils.addParam('sysparm_course_sys_id', g_form.getValue('course'));
+    gaTrainingUtils.addParam('sysparm_course_date', g_form.getValue('date'));
+    gaTrainingUtils.getXML(evalAnswer);
+
+    function evalAnswer(response) {
+        var answer = response.responseXML.documentElement.getAttribute("answer").toString();
+        if (answer == 'false') {
+            g_form.addErrorMessage('This course is already scheduled for ' + oldValue);
+            g_form.clearValue('date');
+        } else {
+            g_form.clearMessages();
+        }
+    }
+}]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-14 19:08:34&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;a1110526c3344b10600a9e1d050131b8&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_name&gt;Validate Agenda Duplicates Date&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Training Hub" source="x_2031218_traini_0"&gt;d9b3d1edc33c4310600a9e1d05013162&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Training Hub"&gt;d9b3d1edc33c4310600a9e1d05013162&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_client_a1110526c3344b10600a9e1d050131b8&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-14 19:10:53&lt;/sys_updated_on&gt;&lt;table&gt;x_2031218_traini_0_agenda&lt;/table&gt;&lt;type&gt;onChange&lt;/type&gt;&lt;ui_type&gt;0&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_script_client&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-695205385</payload_hash>
+        <record_name>Validate Agenda Duplicates Date</record_name>
+        <reverted_from/>
+        <source>aa59c3edc3b88310600a9e1d05013154</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 19:10:53</sys_created_on>
+        <sys_id>d391c5e6c3344b10600a9e1d05013110</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e27e61f530000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 19:10:53</sys_updated_on>
+        <type>Client Script</type>
+        <update_guid>1791c5e6d1344b103909a55ef2eb5d0f</update_guid>
+        <update_guid_history>1791c5e6d1344b103909a55ef2eb5d0f:-695205385,a51181a6d6344b10f92a3ba0b4bc8b83:632068734</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 19:12:29</sys_created_on>
+        <sys_db_object display_value="" name="sys_script_client">sys_script_client</sys_db_object>
+        <sys_id>7510f8ab190d45f0816fda08d2027900</sys_id>
+        <sys_metadata>a1110526c3344b10600a9e1d050131b8</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Validate Agenda Duplicates Date</sys_name>
+        <sys_package display_value="Training Hub" source="x_2031218_traini_0">d9b3d1edc33c4310600a9e1d05013162</sys_package>
+        <sys_parent display_value="Agenda">bc25d9a1c37c4310600a9e1d0501312c</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Training Hub">d9b3d1edc33c4310600a9e1d05013162</sys_scope>
+        <sys_scope_delete display_value="">3295a5afbd0d470ca78cf99f4bf08b90</sys_scope_delete>
+        <sys_update_name>sys_script_client_a1110526c3344b10600a9e1d050131b8</sys_update_name>
+        <sys_update_version display_value="sys_script_client_a1110526c3344b10600a9e1d050131b8">d391c5e6c3344b10600a9e1d05013110</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 19:12:29</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

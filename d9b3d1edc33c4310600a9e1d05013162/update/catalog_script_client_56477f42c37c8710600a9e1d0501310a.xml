@@ -21,15 +21,15 @@
         <script><![CDATA[function onChange(control, oldValue, newValue, isLoading) {
     if (isLoading || !newValue) return;
 
-    var matricula = new GlideRecord('x_2031218_traini_0_registration'); // nome da sua tabela
-    matricula.addQuery('agenda', newValue);          // campo reference da agenda
-    matricula.addQuery('opened_by', g_user.userID); // sys_id do usuário logado
-    matricula.addQuery('sys_created_by', '!=', 'system'); // segurança extra, ignora registros do sistema
-    matricula.setLimit(1); // não precisa trazer mais de 1
+    var matricula = new GlideRecord('x_2031218_traini_0_registration'); 
+    matricula.addQuery('agenda', newValue);          
+    matricula.addQuery('opened_by', g_user.userID); 
+    matricula.addQuery('sys_created_by', '!=', 'system'); 
+    matricula.setLimit(1); 
     matricula.query(function(result) {
         if (result.next()) {
-            alert('Você já possui uma matrícula para esta agenda!');
-            g_form.setValue('agenda', ''); // limpa o campo
+			g_form.addErrorMessage("You already have a registration for this schedule!");
+            g_form.setValue('agenda', ''); 
         }
     });
 }]]></script>
@@ -39,7 +39,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>56477f42c37c8710600a9e1d0501310a</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_name>No more one agenda</sys_name>
         <sys_overrides/>
         <sys_package display_value="Training Hub" source="x_2031218_traini_0">d9b3d1edc33c4310600a9e1d05013162</sys_package>
@@ -47,7 +47,7 @@
         <sys_scope display_value="Training Hub">d9b3d1edc33c4310600a9e1d05013162</sys_scope>
         <sys_update_name>catalog_script_client_56477f42c37c8710600a9e1d0501310a</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-05-13 19:09:59</sys_updated_on>
+        <sys_updated_on>2026-05-14 22:31:07</sys_updated_on>
         <table/>
         <type>onChange</type>
         <ui_type>10</ui_type>

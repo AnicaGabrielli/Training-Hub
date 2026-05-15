@@ -81,11 +81,21 @@
 </tr>
 </tbody>
 </table>
-<table width="100%" cellspacing="0" cellpadding="0">
+<table style="margin-bottom: 20px;" width="100%" cellspacing="0" cellpadding="0">
 <tbody>
 <tr>
 <td style="background: #fffde7; border-left: 4px solid #FFD600; border-radius: 0 8px 8px 0; padding: 18px 20px;">
 <p style="font-size: 13px; color: #5a4800; line-height: 1.8; margin: 0;"><strong>What happens next?</strong><br>Your direct manager, <strong>${opened_by.manager.first_name}</strong>, will review your request. You will receive another email once the decision is made.</p>
+</td>
+</tr>
+</tbody>
+</table>
+<table style="margin-bottom: 28px;" width="100%" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td style="background: #111111; border-radius: 12px; padding: 20px 24px;">
+<p style="font-size: 11px; letter-spacing: 3px; color: #ffd600; margin: 0 0 8px 0;">]]>📌<![CDATA[ IMPORTANT NOTICE</p>
+<p style="font-size: 13px; color: #cccccc; line-height: 1.8; margin: 0;">By submitting this registration, <strong style="color: #ffffff;">your spot is provisionally reserved</strong>. However, please note that your enrollment is only confirmed upon approval by your direct manager.<br><br><span style="color: #ffd600; font-weight: bold;">⏱ You will receive a final decision within 4 hours.</span></p>
 </td>
 </tr>
 </tbody>
@@ -126,7 +136,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>c0ee5271c3340710600a9e1d050131c6</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>3</sys_mod_count>
         <sys_name>Registration recorded</sys_name>
         <sys_overrides/>
         <sys_package display_value="Training Hub" source="x_2031218_traini_0">d9b3d1edc33c4310600a9e1d05013162</sys_package>
@@ -134,7 +144,7 @@
         <sys_scope display_value="Training Hub">d9b3d1edc33c4310600a9e1d05013162</sys_scope>
         <sys_update_name>sysevent_email_action_c0ee5271c3340710600a9e1d050131c6</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-05-12 19:40:40</sys_updated_on>
+        <sys_updated_on>2026-05-14 23:34:55</sys_updated_on>
         <sys_version>2</sys_version>
         <template display_value="Unsubscribe and Preferences">7ed0481f3b0b2200c869c2c703efc487</template>
         <type>email</type>

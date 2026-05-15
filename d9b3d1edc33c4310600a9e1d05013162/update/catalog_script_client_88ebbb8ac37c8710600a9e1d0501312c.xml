@@ -39,7 +39,7 @@
             }
 
             if (count >= 3) {
-                g_form.addErrorMessage('Você atingiu o limite de 3 participações neste curso.');
+                g_form.addErrorMessage('You have reached the limit of 3 participations in this course.');
                 g_form.setValue('agenda', '');
             }
         });
@@ -51,7 +51,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>88ebbb8ac37c8710600a9e1d0501312c</sys_id>
-        <sys_mod_count>5</sys_mod_count>
+        <sys_mod_count>6</sys_mod_count>
         <sys_name>No more 3 same course</sys_name>
         <sys_overrides/>
         <sys_package display_value="Training Hub" source="x_2031218_traini_0">d9b3d1edc33c4310600a9e1d05013162</sys_package>
@@ -59,7 +59,7 @@
         <sys_scope display_value="Training Hub">d9b3d1edc33c4310600a9e1d05013162</sys_scope>
         <sys_update_name>catalog_script_client_88ebbb8ac37c8710600a9e1d0501312c</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-05-13 19:55:25</sys_updated_on>
+        <sys_updated_on>2026-05-14 22:51:29</sys_updated_on>
         <table/>
         <type>onChange</type>
         <ui_type>10</ui_type>

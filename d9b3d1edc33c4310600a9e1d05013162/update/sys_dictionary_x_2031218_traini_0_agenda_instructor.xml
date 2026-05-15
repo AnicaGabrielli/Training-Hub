@@ -44,7 +44,7 @@
         <reference_cascade_rule/>
         <reference_floats>false</reference_floats>
         <reference_key/>
-        <reference_qual>javascript:new AgendaUtils().getInstructors();</reference_qual>
+        <reference_qual>javascript: new AgendaUtils().getInstructors(current.date);</reference_qual>
         <reference_qual_condition/>
         <reference_type/>
         <spell_check>false</spell_check>
@@ -58,7 +58,7 @@
         <sys_scope display_value="Training Hub">d9b3d1edc33c4310600a9e1d05013162</sys_scope>
         <sys_update_name>sys_dictionary_x_2031218_traini_0_agenda_instructor</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-05-12 16:28:20</sys_updated_on>
+        <sys_updated_on>2026-05-15 01:54:57</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="18145521c37c4310600a9e1d05013187" label="Course" max_length="40" name="x_2031218_traini_0_course" type="collection">
+        <element label="Integration  error message" max_length="1000" name="integration_error_message" type="string"/>
+        <element choice="1" label="Integration state" max_length="40" name="integration_state" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Integration Sucess" sequence="2" value="3"/>
+                <element inactive_on_update="false" label="Starting" sequence="0" value="1"/>
+                <element inactive_on_update="false" label="Integrating" sequence="1" value="2"/>
+                <element inactive_on_update="false" label="Integration Failure" sequence="3" value="4"/>
+            </choice>
+        </element>
+        <element label="Description" max_length="1000" name="description" type="string"/>
+        <element label="Name" max_length="240" name="name" type="string"/>
+    </element>
+</database>

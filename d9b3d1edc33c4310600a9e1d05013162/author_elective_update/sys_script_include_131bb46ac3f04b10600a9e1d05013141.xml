@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="DELETE">
+        <access>public</access>
+        <active>true</active>
+        <api_name>x_2031218_traini_0.TrainingUtils</api_name>
+        <caller_access/>
+        <client_callable>true</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>TrainingUtils</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var TrainingUtils = Class.create();
+TrainingUtils.prototype = Object.extendsObject(global.AbstractAjaxProcessor, {
+	courseDateValid: function() {
+		var param_sys_id = this.getParameter('sysparm_course_sys_id');
+		var param_date = this.getParameter('sysparm_course_date');
+
+		//var date = param_date;
+		
+		var grAppointment = new GlideRecord('x_2031218_traini_0_agenda');
+		grAppointment.addQuery('course', param_sys_id);
+		grAppointment.addQuery('date', param_date);
+		grAppointment.query();
+
+		if (grAppointment.next()) {
+			return 'false';
+		}
+		return 'true';
+	},
+    type: 'TrainingUtils'
+});]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 18:42:28</sys_created_on>
+        <sys_id>131bb46ac3f04b10600a9e1d05013141</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name>TrainingUtils</sys_name>
+        <sys_package display_value="Training Hub" source="x_2031218_traini_0">d9b3d1edc33c4310600a9e1d05013162</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Training Hub">d9b3d1edc33c4310600a9e1d05013162</sys_scope>
+        <sys_update_name>sys_script_include_131bb46ac3f04b10600a9e1d05013141</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 19:04:23</sys_updated_on>
+    </sys_script_include>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Training Hub">d9b3d1edc33c4310600a9e1d05013162</application>
+        <file_path/>
+        <instance_id>20f7abe6db0abd10ebdd2a5913961935</instance_id>
+        <instance_name>dev194071</instance_name>
+        <name>sys_script_include_131bb46ac3f04b10600a9e1d05013141</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_script_include"&gt;&lt;sys_script_include action="INSERT_OR_UPDATE"&gt;&lt;access&gt;public&lt;/access&gt;&lt;active&gt;true&lt;/active&gt;&lt;api_name&gt;x_2031218_traini_0.TrainingUtils&lt;/api_name&gt;&lt;caller_access/&gt;&lt;client_callable&gt;true&lt;/client_callable&gt;&lt;description/&gt;&lt;mobile_callable&gt;false&lt;/mobile_callable&gt;&lt;name&gt;TrainingUtils&lt;/name&gt;&lt;sandbox_callable&gt;false&lt;/sandbox_callable&gt;&lt;script&gt;&lt;![CDATA[var TrainingUtils = Class.create();
+TrainingUtils.prototype = Object.extendsObject(global.AbstractAjaxProcessor, {
+	courseDateValid: function() {
+		var param_sys_id = this.getParameter('sysparm_course_sys_id');
+		var param_date = this.getParameter('sysparm_course_date');
+
+		//var date = param_date;
+		
+		var grAppointment = new GlideRecord('x_2031218_traini_0_agenda');
+		grAppointment.addQuery('course', param_sys_id);
+		grAppointment.addQuery('date', param_date);
+		grAppointment.query();
+
+		if (grAppointment.next()) {
+			return 'false';
+		}
+		return 'true';
+	},
+    type: 'TrainingUtils'
+});]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_include&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-14 18:42:28&lt;/sys_created_on&gt;&lt;sys_id&gt;131bb46ac3f04b10600a9e1d05013141&lt;/sys_id&gt;&lt;sys_mod_count&gt;5&lt;/sys_mod_count&gt;&lt;sys_name&gt;TrainingUtils&lt;/sys_name&gt;&lt;sys_package display_value="Training Hub" source="x_2031218_traini_0"&gt;d9b3d1edc33c4310600a9e1d05013162&lt;/sys_package&gt;&lt;sys_policy&gt;read&lt;/sys_policy&gt;&lt;sys_scope display_value="Training Hub"&gt;d9b3d1edc33c4310600a9e1d05013162&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_include_131bb46ac3f04b10600a9e1d05013141&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-14 19:04:23&lt;/sys_updated_on&gt;&lt;/sys_script_include&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-826236670</payload_hash>
+        <record_name>TrainingUtils</record_name>
+        <reverted_from/>
+        <source>aa59c3edc3b88310600a9e1d05013154</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 19:04:23</sys_created_on>
+        <sys_id>50204de2c3344b10600a9e1d050131ce</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e27e02ce40000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 19:04:23</sys_updated_on>
+        <type>Script Include</type>
+        <update_guid>dc204de2e9344b10d82b135aab28adcc</update_guid>
+        <update_guid_history>dc204de2e9344b10d82b135aab28adcc:-826236670,d7bff4e238344b10a6d4bab82ed16085:-1301223660,271efceed4f04b109ef734a430aa1126:1617401159,b77cb4ea67f04b105ce36c76bdf45a8e:703128594,77db7caab6f04b103af2a82b152c0e36:449189957,531bf46a41f04b1071ec4f629f52d7d3:1726646932</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 19:13:41</sys_created_on>
+        <sys_db_object display_value="" name="sys_script_include">sys_script_include</sys_db_object>
+        <sys_id>3518c47593e34456b4efd7750c8ab744</sys_id>
+        <sys_metadata>131bb46ac3f04b10600a9e1d05013141</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>TrainingUtils</sys_name>
+        <sys_package display_value="Training Hub" source="x_2031218_traini_0">d9b3d1edc33c4310600a9e1d05013162</sys_package>
+        <sys_parent/>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Training Hub">d9b3d1edc33c4310600a9e1d05013162</sys_scope>
+        <sys_scope_delete display_value="">3295a5afbd0d470ca78cf99f4bf08b90</sys_scope_delete>
+        <sys_update_name>sys_script_include_131bb46ac3f04b10600a9e1d05013141</sys_update_name>
+        <sys_update_version display_value="sys_script_include_131bb46ac3f04b10600a9e1d05013141">50204de2c3344b10600a9e1d050131ce</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 19:13:41</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

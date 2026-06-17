@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="c5d46161c3fc4310600a9e1d05013105" extends="task" label="Registration" max_length="40" name="x_2031218_traini_0_registration" type="collection">
+        <element label="Student" max_length="32" name="student" reference="sys_user" reference_qual="roles=x_2031218_traini_0.training_users^EQ" reference_qual_condition="roles=x_2031218_traini_0.training_users^EQ" type="reference"/>
+        <element label="Reproval reason" max_length="1000" name="reproval_reason" type="string"/>
+        <element label="Agenda" max_length="32" name="agenda" reference="x_2031218_traini_0_agenda" type="reference"/>
+    </element>
+</database>

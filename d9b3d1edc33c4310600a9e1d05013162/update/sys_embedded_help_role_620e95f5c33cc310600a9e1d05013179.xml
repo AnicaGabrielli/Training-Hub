@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>1000</order>
+        <role display_value="x_2031218_traini_0.training_users" name="x_2031218_traini_0.training_users">37dd51f5c33cc310600a9e1d05013176</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-12 13:19:38</sys_created_on>
+        <sys_id>620e95f5c33cc310600a9e1d05013179</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>37dd51f5c33cc310600a9e1d05013176</sys_name>
+        <sys_package display_value="Training Hub" source="x_2031218_traini_0">d9b3d1edc33c4310600a9e1d05013162</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Training Hub">d9b3d1edc33c4310600a9e1d05013162</sys_scope>
+        <sys_update_name>sys_embedded_help_role_620e95f5c33cc310600a9e1d05013179</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-12 13:19:38</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>

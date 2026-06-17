@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_user_criteria_mtom">
+    <sc_cat_item_user_criteria_mtom action="INSERT_OR_UPDATE">
+        <sc_cat_item display_value="Registration">93d35db1c3f8c310600a9e1d0501313c</sc_cat_item>
+        <sys_class_name>sc_cat_item_user_criteria_mtom</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-12 16:47:10</sys_created_on>
+        <sys_id>b68d06f1c3b00710600a9e1d050131c3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Registration.Training Users</sys_name>
+        <sys_package display_value="Training Hub" source="x_2031218_traini_0">d9b3d1edc33c4310600a9e1d05013162</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Training Hub">d9b3d1edc33c4310600a9e1d05013162</sys_scope>
+        <sys_update_name>sc_cat_item_user_criteria_mtom_b68d06f1c3b00710600a9e1d050131c3</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-12 16:47:10</sys_updated_on>
+        <user_criteria display_value="Training Users">217d5d75c33cc310600a9e1d050131df</user_criteria>
+    </sc_cat_item_user_criteria_mtom>
+</record_update>

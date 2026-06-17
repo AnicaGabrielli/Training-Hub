@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="catalog_ui_policy_action">
+    <catalog_ui_policy_action action="DELETE">
+        <catalog_item display_value="Registration">93d35db1c3f8c310600a9e1d0501313c</catalog_item>
+        <catalog_variable>IO:f547a5b9c37cc310600a9e1d05013117</catalog_variable>
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field/>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>ignore</mandatory>
+        <order>100</order>
+        <sys_class_name>catalog_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 22:19:53</sys_created_on>
+        <sys_id>9ddc212ec3784b10600a9e1d050131be</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>instructor</sys_name>
+        <sys_package display_value="Training Hub" source="x_2031218_traini_0">d9b3d1edc33c4310600a9e1d05013162</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Training Hub">d9b3d1edc33c4310600a9e1d05013162</sys_scope>
+        <sys_update_name>catalog_ui_policy_action_9ddc212ec3784b10600a9e1d050131be</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 22:19:53</sys_updated_on>
+        <table/>
+        <ui_policy display_value="Hide when ampty">e09c29eac3784b10600a9e1d05013103</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <variable>instructor</variable>
+        <variable_set/>
+        <visible>false</visible>
+    </catalog_ui_policy_action>
+    <sys_translated_text action="DELETE" query="documentkey=9ddc212ec3784b10600a9e1d050131be"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Training Hub">d9b3d1edc33c4310600a9e1d05013162</application>
+        <file_path/>
+        <instance_id>20f7abe6db0abd10ebdd2a5913961935</instance_id>
+        <instance_name>dev194071</instance_name>
+        <name>catalog_ui_policy_action_9ddc212ec3784b10600a9e1d050131be</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="catalog_ui_policy_action"><catalog_ui_policy_action action="INSERT_OR_UPDATE"><catalog_item display_value="Registration">93d35db1c3f8c310600a9e1d0501313c</catalog_item><catalog_variable>IO:f547a5b9c37cc310600a9e1d05013117</catalog_variable><cleared>false</cleared><disabled>ignore</disabled><field/><field_message/><field_message_type>none</field_message_type><mandatory>ignore</mandatory><order>100</order><sys_class_name>catalog_ui_policy_action</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-05-14 22:19:53</sys_created_on><sys_id>9ddc212ec3784b10600a9e1d050131be</sys_id><sys_mod_count>0</sys_mod_count><sys_name>instructor</sys_name><sys_package display_value="Training Hub" source="x_2031218_traini_0">d9b3d1edc33c4310600a9e1d05013162</sys_package><sys_policy/><sys_scope display_value="Training Hub">d9b3d1edc33c4310600a9e1d05013162</sys_scope><sys_update_name>catalog_ui_policy_action_9ddc212ec3784b10600a9e1d050131be</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-05-14 22:19:53</sys_updated_on><table/><ui_policy display_value="Hide when ampty">e09c29eac3784b10600a9e1d05013103</ui_policy><value/><value_action>ignore</value_action><variable>instructor</variable><variable_set/><visible>false</visible></catalog_ui_policy_action><sys_translated_text action="delete_multiple" query="documentkey=9ddc212ec3784b10600a9e1d050131be"/></record_update>]]></payload>
+        <payload_hash>1534981212</payload_hash>
+        <record_name>instructor</record_name>
+        <reverted_from/>
+        <source>aa59c3edc3b88310600a9e1d05013154</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 22:19:53</sys_created_on>
+        <sys_id>00eca12ec3784b10600a9e1d0501315e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e289329320000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 22:19:53</sys_updated_on>
+        <type>Catalog UI Policy Action</type>
+        <update_guid>0ceca12ebe784b1068a1af893fb9065c</update_guid>
+        <update_guid_history>0ceca12ebe784b1068a1af893fb9065c:1534981212</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="instructor">7c3dad2ec3784b10600a9e1d050131a6</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 22:21:18</sys_created_on>
+        <sys_db_object display_value="" name="catalog_ui_policy_action">catalog_ui_policy_action</sys_db_object>
+        <sys_id>8fe3094f1b9f4f91a82c320cc8d28089</sys_id>
+        <sys_metadata>9ddc212ec3784b10600a9e1d050131be</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>instructor</sys_name>
+        <sys_package display_value="Training Hub" source="x_2031218_traini_0">d9b3d1edc33c4310600a9e1d05013162</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Training Hub">d9b3d1edc33c4310600a9e1d05013162</sys_scope>
+        <sys_scope_delete display_value="">3295a5afbd0d470ca78cf99f4bf08b90</sys_scope_delete>
+        <sys_update_name>catalog_ui_policy_action_9ddc212ec3784b10600a9e1d050131be</sys_update_name>
+        <sys_update_version display_value="catalog_ui_policy_action_9ddc212ec3784b10600a9e1d050131be">00eca12ec3784b10600a9e1d0501315e</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 22:21:18</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

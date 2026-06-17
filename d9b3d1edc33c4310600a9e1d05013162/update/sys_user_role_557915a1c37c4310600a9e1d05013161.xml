@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description/>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id>8h77X6WMVYBBb/cbQZy3oR77mF9V08pIxBtl1QFEWeU=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_2031218_traini_0.agenda_user</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>agenda_user</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-11 18:21:08</sys_created_on>
+        <sys_id>557915a1c37c4310600a9e1d05013161</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2031218_traini_0.agenda_user</sys_name>
+        <sys_package display_value="Training Hub" source="x_2031218_traini_0">d9b3d1edc33c4310600a9e1d05013162</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Training Hub">d9b3d1edc33c4310600a9e1d05013162</sys_scope>
+        <sys_update_name>sys_user_role_557915a1c37c4310600a9e1d05013161</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-11 18:21:08</sys_updated_on>
+    </sys_user_role>
+</record_update>

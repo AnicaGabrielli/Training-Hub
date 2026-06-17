@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field>course</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Curso validate</name>
+        <order/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading) {
+    if (isLoading || !newValue) return;
+
+    var sysparm_course  = newValue;
+    var sysparm_date    = g_form.getValue('date');
+
+    if (!sysparm_course || !sysparm_date) return;
+
+    var ga = new GlideAjax('CourseDateValidator');
+    ga.addParam('sysparm_name',    'checkCourseDate');
+    ga.addParam('sysparm_course',  sysparm_course);
+    ga.addParam('sysparm_date',    sysparm_date);
+    ga.addParam('sysparm_current', g_form.getUniqueValue());
+
+    ga.getXMLAnswer(function(response) {
+        if (response === 'true') {
+            g_form.addErrorMessage('There is already a training scheduled for this course on the selected date.');
+            g_form.clearValue('date');
+            g_form.clearValue('course');
+        }
+    });
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-15 02:22:28</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>e134626ec3308b10600a9e1d0501312d</sys_id>
+        <sys_mod_count>9</sys_mod_count>
+        <sys_name>Curso validate</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Training Hub" source="x_2031218_traini_0">d9b3d1edc33c4310600a9e1d05013162</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Training Hub">d9b3d1edc33c4310600a9e1d05013162</sys_scope>
+        <sys_update_name>sys_script_client_e134626ec3308b10600a9e1d0501312d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-15 19:21:05</sys_updated_on>
+        <table>x_2031218_traini_0_agenda</table>
+        <type>onChange</type>
+        <ui_type>10</ui_type>
+        <view/>
+    </sys_script_client>
+</record_update>

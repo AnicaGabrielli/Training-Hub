@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field>date</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Date Validate</name>
+        <order/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading) {
+    if (isLoading || newValue === "") {
+        return;
+    }
+
+    var course = g_form.getValue('course');
+    var date = newValue;
+
+    var formatted_date = date.split("/");
+    date = formatted_date[2] + "-" + formatted_date[1] + "-" + formatted_date[0];
+
+    // g_form.addInfoMessage('COURSE -> ' + course);
+    // g_form.addInfoMessage('DATE -> ' + date);
+
+    if (!course) {
+        return;
+    }
+
+    // g_form.addInfoMessage('Iniciando GlideAjax...');
+
+    var ga = new GlideAjax('CourseDateValidator');
+    ga.addParam('sysparm_name', 'checkCourseDate');
+    ga.addParam('sysparm_course', course);
+    ga.addParam('sysparm_date', date);
+    // ga.addParam('sysparm_current', g_form.getUniqueValue());
+
+    ga.getXMLAnswer(function(response) {
+        // g_form.addInfoMessage('RESPOSTA AJAX -> [' + response + ']');
+        if (response === 'true') {
+            g_form.addErrorMessage('There is already a training scheduled for this course on the selected date.');
+            g_form.clearValue('date');
+            g_form.clearValue('course');
+        }
+    });
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-15 02:21:36</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>52b3a22ec3308b10600a9e1d050131a2</sys_id>
+        <sys_mod_count>25</sys_mod_count>
+        <sys_name>Date Validate</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Training Hub" source="x_2031218_traini_0">d9b3d1edc33c4310600a9e1d05013162</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Training Hub">d9b3d1edc33c4310600a9e1d05013162</sys_scope>
+        <sys_update_name>sys_script_client_52b3a22ec3308b10600a9e1d050131a2</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-15 19:15:16</sys_updated_on>
+        <table>x_2031218_traini_0_agenda</table>
+        <type>onChange</type>
+        <ui_type>10</ui_type>
+        <view/>
+    </sys_script_client>
+</record_update>
